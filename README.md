@@ -6,7 +6,7 @@ SCUDEM XI 2026, Problem B — Team 26038. A two-forager model connecting spatial
 
 ## Status and main result
 
-This private repository preserves the competition model and subsequent analysis and manuscript preparation. The manuscript is an unpublished author-review draft, not a revised competition submission. The unchanged v4 simulator was replayed over all **10,392 archived tasks** in GNU Octave 10.3.0; all outputs matched to numerical precision.
+This repository preserves the competition model and subsequent analysis and manuscript preparation. The manuscript is an unpublished author-review draft, not a revised competition submission. The unchanged v4 simulator was replayed over all **10,392 archived tasks** in GNU Octave 10.3.0; all outputs matched to numerical precision.
 
 DD is the unique Nash equilibrium of the estimated H/D mean payoff table. One unilateral-deviation confidence interval includes zero. HH gives both animals higher estimated mean intake than DD, but those improvements also have intervals including zero. Silence has the highest baseline pair total. These are conditional simulation results, not calibrated predictions of spider-monkey behavior.
 
@@ -50,4 +50,4 @@ The manuscript contains the scientific and software bibliography. External repos
 
 ## Competition visibility and reuse
 
-Keep this repository private while judging is ongoing. See `COMPETITION_STATUS.md` for the checked rules and their limits. No open-source license has been assigned; a team-approved license can be added later. Inclusion in this repository does not grant redistribution rights to third-party materials.
+This repository is public at the team owner’s request. See `COMPETITION_STATUS.md` for the checked rules and their limits. No open-source license has been assigned; a team-approved license can be added later. Inclusion in this repository does not grant redistribution rights to third-party materials.
