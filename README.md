@@ -6,7 +6,7 @@ SCUDEM XI 2026, Problem B — Team 26038. A two-forager model connecting spatial
 
 ## Status and main result
 
-This repository preserves the competition model and subsequent analysis and manuscript preparation. The manuscript is an unpublished author-review draft, not a revised competition submission. The unchanged v4 simulator was replayed over all **10,392 archived tasks** in GNU Octave 10.3.0; all outputs matched to numerical precision.
+This repository preserves the competition model and subsequent analysis. Manuscripts will be added after publication. The unchanged v4 simulator was replayed over all **10,392 archived tasks** in GNU Octave 10.3.0; all outputs matched to numerical precision.
 
 DD is the unique Nash equilibrium of the estimated H/D mean payoff table. One unilateral-deviation confidence interval includes zero. HH gives both animals higher estimated mean intake than DD, but those improvements also have intervals including zero. Silence has the highest baseline pair total. These are conditional simulation results, not calibrated predictions of spider-monkey behavior.
 
@@ -39,14 +39,13 @@ This regenerates statistical tables and plots from per-world results. Task gener
 - `code/`: unchanged v4 model, tests, batch harness and analysis scripts.
 - `data/`: archived tasks, world-level outcomes and derived summaries.
 - `figures/`: competition analysis plots.
-- `paper/`: later manuscript draft; its four figures are embedded in the Word/PDF files.
 - `verification/`: replay comparisons, data checks, equation/source map and verification report.
 
 Food is finite and nonrenewable. The v5 replenishment extension is not included. No bonuses for honesty, penalties for deception, learned trust or calibrated biological units are imposed.
 
 ## References
 
-The manuscript contains the scientific and software bibliography. External repositories were consulted as implementation references; they are not runtime dependencies of the self-contained simulator.
+Scientific references are documented in the simulator source. External repositories were consulted as implementation references; they are not runtime dependencies of the self-contained simulator.
 
 ## Competition visibility and reuse
 
