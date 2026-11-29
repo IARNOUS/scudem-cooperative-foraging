@@ -44,9 +44,9 @@ This regenerates statistical tables and plots from per-world results. Task gener
 
 Food is finite and nonrenewable. The v5 replenishment extension is not included. No bonuses for honesty, penalties for deception, learned trust or calibrated biological units are imposed.
 
-## Attribution and AI assistance
+## References
 
-The manuscript contains the scientific and software bibliography. External repositories were consulted as implementation references; they are not runtime dependencies of the self-contained simulator. AI assistance supported research, equations, model/code development, debugging, analysis and manuscript/figure preparation. See `AI_USE.md`.
+The manuscript contains the scientific and software bibliography. External repositories were consulted as implementation references; they are not runtime dependencies of the self-contained simulator.
 
 ## Competition visibility and reuse
 
