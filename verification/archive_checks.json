@@ -1,0 +1,223 @@
+[
+  {
+    "check": "Source hash matches uploaded validation manifest",
+    "status": "PASS",
+    "detail": "3643be6f89bd4ab304f93c180ac848bd2752a16ee909775f012cfe7616e79d47"
+  },
+  {
+    "check": "training count and unique task IDs",
+    "status": "PASS",
+    "detail": 5832
+  },
+  {
+    "check": "training row identity",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training finite outputs except undefined accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training no duplicate candidate/world",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training food conservation and bounds",
+    "status": "PASS",
+    "detail": 1.13686837722e-13
+  },
+  {
+    "check": "training endpoint monotonicity and individual sum",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training report counts and accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training bounded normalized metrics",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "training t90 reached",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation count and unique task IDs",
+    "status": "PASS",
+    "detail": 1700
+  },
+  {
+    "check": "validation row identity",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation finite outputs except undefined accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation no duplicate candidate/world",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation food conservation and bounds",
+    "status": "PASS",
+    "detail": 1.13686837722e-13
+  },
+  {
+    "check": "validation endpoint monotonicity and individual sum",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation report counts and accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation bounded normalized metrics",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation t90 reached",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions count and unique task IDs",
+    "status": "PASS",
+    "detail": 2860
+  },
+  {
+    "check": "questions row identity",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions finite outputs except undefined accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions no duplicate candidate/world",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions food conservation and bounds",
+    "status": "PASS",
+    "detail": 2.27373675443e-13
+  },
+  {
+    "check": "questions endpoint monotonicity and individual sum",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions report counts and accuracy",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions bounded normalized metrics",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "questions t90 reached",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "Three experiment seed sets disjoint",
+    "status": "PASS",
+    "detail": {
+      "training": [
+        1,
+        12,
+        12
+      ],
+      "validation": [
+        10001,
+        10100,
+        100
+      ],
+      "questions": [
+        20001,
+        32030,
+        120
+      ]
+    }
+  },
+  {
+    "check": "Training-only selections reproduced",
+    "status": "PASS",
+    "detail": {
+      "food300": 70,
+      "honest_food300": 163,
+      "early_collection": 330,
+      "fast90": 18
+    }
+  },
+  {
+    "check": "Balanced 486 by 12 factorial",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "validation_summary reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "question_summary reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "paired_validation reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "sensitivity reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "negative_report_contrasts reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "robustness_contrasts reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "deception_incentives reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "controlled_contrasts reanalysis matches archived table",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "Independent paired-t recalculation agrees",
+    "status": "PASS",
+    "detail": ""
+  }
+]

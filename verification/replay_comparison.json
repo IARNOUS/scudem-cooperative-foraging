@@ -1,0 +1,109 @@
+{
+  "total_replayed": 10392,
+  "source_hash_unchanged": true,
+  "stages": [
+    {
+      "stage": "training",
+      "rows": 5832,
+      "passed": true,
+      "maximum_absolute_difference": 6.310887241768095e-30,
+      "nan_patterns_match": true,
+      "column_maximum_differences": {
+        "task": 0.0,
+        "candidate": 0.0,
+        "seed": 0.0,
+        "J150": 0.0,
+        "J300": 0.0,
+        "J600": 0.0,
+        "J1500": 0.0,
+        "E1_300": 0.0,
+        "E2_300": 0.0,
+        "AUC300": 0.0,
+        "t90": 0.0,
+        "t90Reached": 0.0,
+        "reports": 0.0,
+        "correct": 0.0,
+        "accuracy": 0.0,
+        "intendedDeceptive": 0.0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "meanDistance": 0.0,
+        "contactFraction": 0.0,
+        "conservation": 6.310887241768095e-30
+      },
+      "max_conservation_error": 1.13686837722e-13
+    },
+    {
+      "stage": "validation",
+      "rows": 1700,
+      "passed": true,
+      "maximum_absolute_difference": 0.0,
+      "nan_patterns_match": true,
+      "column_maximum_differences": {
+        "task": 0.0,
+        "candidate": 0.0,
+        "seed": 0.0,
+        "J150": 0.0,
+        "J300": 0.0,
+        "J600": 0.0,
+        "J1500": 0.0,
+        "E1_300": 0.0,
+        "E2_300": 0.0,
+        "AUC300": 0.0,
+        "t90": 0.0,
+        "t90Reached": 0.0,
+        "reports": 0.0,
+        "correct": 0.0,
+        "accuracy": 0.0,
+        "intendedDeceptive": 0.0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "meanDistance": 0.0,
+        "contactFraction": 0.0,
+        "conservation": 0.0
+      },
+      "max_conservation_error": 1.13686837722e-13
+    },
+    {
+      "stage": "questions",
+      "rows": 2860,
+      "passed": true,
+      "maximum_absolute_difference": 0.0,
+      "nan_patterns_match": true,
+      "column_maximum_differences": {
+        "task": 0.0,
+        "candidate": 0.0,
+        "seed": 0.0,
+        "J150": 0.0,
+        "J300": 0.0,
+        "J600": 0.0,
+        "J1500": 0.0,
+        "E1_300": 0.0,
+        "E2_300": 0.0,
+        "AUC300": 0.0,
+        "t90": 0.0,
+        "t90Reached": 0.0,
+        "reports": 0.0,
+        "correct": 0.0,
+        "accuracy": 0.0,
+        "intendedDeceptive": 0.0,
+        "positive": 0.0,
+        "negative": 0.0,
+        "meanDistance": 0.0,
+        "contactFraction": 0.0,
+        "conservation": 0.0
+      },
+      "max_conservation_error": 2.27373675443e-13
+    }
+  ],
+  "execution": {
+    "runtime": "GNU Octave 10.3.0",
+    "seconds": 610.8216378688812,
+    "workers": 2,
+    "stages": [
+      "validation",
+      "training",
+      "questions"
+    ]
+  }
+}

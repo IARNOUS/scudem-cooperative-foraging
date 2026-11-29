@@ -1,0 +1,32 @@
+[
+  {
+    "file": "training_tasks",
+    "identical": true,
+    "rows": 5832
+  },
+  {
+    "file": "validation_tasks",
+    "identical": true,
+    "rows": 1700
+  },
+  {
+    "file": "questions_tasks",
+    "identical": true,
+    "rows": 2860
+  },
+  {
+    "file": "grid",
+    "identical": true,
+    "rows": 486
+  },
+  {
+    "file": "validation_design",
+    "identical": true,
+    "rows": 17
+  },
+  {
+    "file": "question_design",
+    "identical": true,
+    "rows": 83
+  }
+]

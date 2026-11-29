@@ -1,0 +1,111 @@
+{
+  "train_runs": 5832,
+  "validation_runs": 1700,
+  "question_runs": 2860,
+  "max_conservation_error": 2.27373675443e-13,
+  "train_J1500_min": 360.0,
+  "train_J1500_max": 360.0,
+  "validation_J1500_min": 360.0,
+  "validation_J1500_max": 360.0,
+  "main_effect_variance_fraction": 0.475987164199212,
+  "interaction_variance_fraction": 0.5240128358007881,
+  "all_validation_t90_reached": true,
+  "sensitivity": [
+    {
+      "field": "R",
+      "label": "Communication reach",
+      "range": 15.515470437444947,
+      "lo": 8.182937937819885,
+      "hi": 22.905157993056175,
+      "variance_fraction": 0.21973997490569194
+    },
+    {
+      "field": "initialSeparation",
+      "label": "Initial separation",
+      "range": 10.966178789918786,
+      "lo": 7.548997336290698,
+      "hi": 16.223965774983622,
+      "variance_fraction": 0.1095913816764665
+    },
+    {
+      "field": "deceptionProbability",
+      "label": "Deception probability",
+      "range": 10.1150166692222,
+      "lo": 7.681950855168424,
+      "hi": 20.147887307369732,
+      "variance_fraction": 0.09047943488325684
+    },
+    {
+      "field": "interval",
+      "label": "Communication interval",
+      "range": 5.956951318272672,
+      "lo": 2.605053079893847,
+      "hi": 10.442372757264952,
+      "variance_fraction": 0.03182503070457847
+    },
+    {
+      "field": "reportWidth",
+      "label": "Report width",
+      "range": 5.086578538266508,
+      "lo": 2.2498425391091943,
+      "hi": 8.359820263272814,
+      "variance_fraction": 0.024309408254517623
+    },
+    {
+      "field": "negativeReports",
+      "label": "Negative reports",
+      "range": 0.17822163971197824,
+      "lo": 0.039517018079716595,
+      "hi": 3.2872922259189417,
+      "variance_fraction": 4.1933774700634426e-05
+    }
+  ],
+  "payoffs": {
+    "HH": [
+      144.07499010194698,
+      147.51908889525998
+    ],
+    "HD": [
+      133.886298295031,
+      164.25896258950598
+    ],
+    "DH": [
+      166.598693070838,
+      130.795705437779
+    ],
+    "DD": [
+      141.23576607426102,
+      141.446167210835
+    ]
+  }
+}
+                       label metric   n       mean       se         lo         hi
+                 baseline_DD   J300 100 282.681933 4.310772 274.128426 291.235440
+                 baseline_DH   J300 100 297.394399 3.495721 290.458129 304.330668
+                 baseline_HD   J300 100 298.145261 3.532471 291.136072 305.154449
+                 baseline_HH   J300 100 291.594079 3.646767 284.358102 298.830056
+             baseline_Silent   J300 100 317.558851 3.634072 310.348064 324.769638
+early_collection_honest_same   J300 100 316.672352 3.581505 309.565868 323.778835
+   early_collection_selected   J300 100 318.565714 3.610288 311.402121 325.729308
+early_collection_silent_same   J300 100 318.886922 3.504802 311.932635 325.841208
+          fast90_honest_same   J300 100 296.445120 3.803323 288.898502 303.991738
+             fast90_selected   J300 100 326.827151 3.331090 320.217546 333.436757
+          fast90_silent_same   J300 100 318.886922 3.504802 311.932635 325.841208
+         food300_honest_same   J300 100 292.552066 3.712041 285.186572 299.917561
+            food300_selected   J300 100 307.713727 3.379979 301.007115 314.420339
+         food300_silent_same   J300 100 318.886922 3.504802 311.932635 325.841208
+  honest_food300_honest_same   J300 100 308.484531 3.745007 301.053625 315.915438
+     honest_food300_selected   J300 100 308.484531 3.745007 301.053625 315.915438
+  honest_food300_silent_same   J300 100 318.886922 3.504802 311.932635 325.841208
+selection     control metric   n       mean       se         lo        hi
+  food300 silent_same   J300 100 -11.173195 4.399817 -19.903387 -2.443003
+  food300 honest_same   J300 100  15.161660 4.634086   5.966628 24.356692
+            group  value  n      mean        se         lo        hi
+  food_robustness     15 20  0.902172  1.413550  -2.056423  3.860767
+  food_robustness     60 20 -6.794988 10.791992 -29.382888 15.792912
+  food_robustness    180 20 28.398343 16.959778  -7.098880 63.895567
+policy_robustness      0 30 -2.089947  6.873715 -16.148274 11.968379
+policy_robustness      1 30 -0.610213  9.491245 -20.021988 18.801563
+memory_robustness     20 30 13.554359  9.832210  -6.554769 33.663488
+memory_robustness     60 30 -8.436995  7.421696 -23.616068  6.742077
+memory_robustness    180 30 -9.068201  9.040102 -27.557287  9.420884

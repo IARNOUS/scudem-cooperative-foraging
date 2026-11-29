@@ -1,0 +1,81 @@
+{
+  "train_runs": 5832,
+  "validation_runs": 1700,
+  "question_runs": 2860,
+  "max_conservation_error": 2.27373675443e-13,
+  "train_J1500_min": 360.0,
+  "train_J1500_max": 360.0,
+  "validation_J1500_min": 360.0,
+  "validation_J1500_max": 360.0,
+  "main_effect_variance_fraction": 0.475987164199212,
+  "interaction_variance_fraction": 0.5240128358007881,
+  "all_validation_t90_reached": true,
+  "sensitivity": [
+    {
+      "field": "R",
+      "label": "Communication reach",
+      "range": 15.515470437444947,
+      "lo": 8.182937937819885,
+      "hi": 22.905157993056175,
+      "variance_fraction": 0.21973997490569194
+    },
+    {
+      "field": "initialSeparation",
+      "label": "Initial separation",
+      "range": 10.966178789918786,
+      "lo": 7.548997336290698,
+      "hi": 16.223965774983622,
+      "variance_fraction": 0.1095913816764665
+    },
+    {
+      "field": "deceptionProbability",
+      "label": "Deception probability",
+      "range": 10.1150166692222,
+      "lo": 7.681950855168424,
+      "hi": 20.147887307369732,
+      "variance_fraction": 0.09047943488325684
+    },
+    {
+      "field": "interval",
+      "label": "Communication interval",
+      "range": 5.956951318272672,
+      "lo": 2.605053079893847,
+      "hi": 10.442372757264952,
+      "variance_fraction": 0.03182503070457847
+    },
+    {
+      "field": "reportWidth",
+      "label": "Report width",
+      "range": 5.086578538266508,
+      "lo": 2.2498425391091943,
+      "hi": 8.359820263272814,
+      "variance_fraction": 0.024309408254517623
+    },
+    {
+      "field": "negativeReports",
+      "label": "Negative reports",
+      "range": 0.17822163971197824,
+      "lo": 0.039517018079716595,
+      "hi": 3.2872922259189417,
+      "variance_fraction": 4.1933774700634426e-05
+    }
+  ],
+  "payoffs": {
+    "HH": [
+      144.07499010194698,
+      147.51908889525998
+    ],
+    "HD": [
+      133.886298295031,
+      164.25896258950598
+    ],
+    "DH": [
+      166.598693070838,
+      130.795705437779
+    ],
+    "DD": [
+      141.23576607426102,
+      141.446167210835
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+equations,component,file,line_start,line_end,assessment
+1–2,Discrete modes and continuous state,SCUDEM_Foraging_v4.m,118,126,"feed is a site index or zero; history includes positions, site stocks and intake."
+"3, 8, 13",Movement and nearest eligible target,SCUDEM_Foraging_v4.m,180,198,"Positive-first selection, negative exclusions, and nearest-center distance; speed v with arrival at radius."
+"4–6, 12, 14",Consumption and conservation,SCUDEM_Foraging_v4.m,199,218,Common segment length and simultaneous intake at rate a; each shared site depletes at a times feeder count.
+9,Private evidence and claims,SCUDEM_Foraging_v4.m,128,176,Direct-empty evidence permanent; positive evidence protected for 30; newest accepted claim replaces prior claim.
+10,Message opportunities and range,SCUDEM_Foraging_v4.m,141,179,Periodic opportunities and hard distance cutoff; report source uses least recent report time with index ties.
+11,Deceptive intent and realized accuracy,SCUDEM_Foraging_v4.m,151,175,Generation uses personal observations and independent random draws; actual F is consulted only to score correctness.
+15,Next-event scheduling,SCUDEM_Foraging_v4.m,188,214,"Includes scheduled messages, arrivals, feeding depletion, incidental site entry and waiting-agent expiration wakeups."
+7,Food-time integral and threshold time,run_batch.m,15,24,Linear interpolation and trapezoidal integration of piecewise-linear intake; all archived t90 outcomes reached.
+16,Dimensionless equations,manuscript,0,0,Analytical rescaling; no separate simulated state or new fitted parameters.
+"17, 23",Paired uncertainty,analyze.py,13,17,Per-world differences and Student t intervals; independently reimplemented in audit_archive.py.
+"18–22, 25–26",Game and dominance,analyze.py,93,97,"Payoffs from baseline individual means; algebraic dominance, mixture and perturbation arguments are manuscript analysis."
+24,Sensitivity,analyze.py,45,53,Uniform finite factorial averaging and 2000 paired-world bootstrap draws; seed 4501.

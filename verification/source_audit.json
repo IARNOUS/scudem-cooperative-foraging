@@ -1,0 +1,11 @@
+{
+  "source_sha256": "3643be6f89bd4ab304f93c180ac848bd2752a16ee909775f012cfe7616e79d47",
+  "same_source_in_rerun": true,
+  "adapter_preserves_simulate_body": true,
+  "observations": [
+    "Report archive baseline overrides config defaults: R=60 and initialSeparation=50; defaults are R=100 and initialSeparation=80. Reproduction uses task CSVs, not a no-argument simulation call.",
+    "Claim expiration is checked at event boundaries. Only waiting with no candidates schedules a wake-up at expiry. Manuscript describes this behavior explicitly.",
+    "Contact fraction uses Simpson quadrature on segment indicator values; it is approximate. Mean distance also uses Simpson quadrature. Neither controls food payoffs.",
+    "Runtime comparisons test reproducibility within Octave 10.3.0; they do not establish calibration to animal behavior or execution under MATLAB."
+  ]
+}

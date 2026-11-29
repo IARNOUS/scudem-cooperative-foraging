@@ -1,0 +1,31 @@
+PASS: replay, label symmetry (all strategies), conservation, nondecreasing intake, no-contact equivalence, coarse case, analytic feeding, honest absence messages.
+Search 8/8 complete
+
+Best TESTED (8/8 grid points; total):
+ interval = 5
+ R = 0
+ reportWidth = 0
+Training objective 2.6571; fresh-world validation 3.3873 (SE 3.3873)
+Validation food 3.3873; Silent 3.3873; HH 3.3873
+Not a certified continuous/global optimum. Endpoints need interpretation.
+Search 8/8 complete
+
+Best TESTED (8/8 grid points; total):
+ interval = 5
+ R = 0
+ reportWidth = 0
+Training objective 2.6571; fresh-world validation 3.3873 (SE 3.3873)
+Validation food 3.3873; Silent 3.3873; HH 3.3873
+Not a certified continuous/global optimum. Endpoints need interpretation.
+Search 3/3 complete
+
+Best TESTED (3/8 grid points; total):
+ interval = 10
+ R = 100
+ reportWidth = 0
+Training objective 2.6571; fresh-world validation 3.3873 (SE 3.3873)
+Validation food 3.3873; Silent 3.3873; HH 3.3873
+Not a certified continuous/global optimum. Endpoints need interpretation.
+PASS: enumeration, replay, argmax, fresh-world rerun, budget, seed separation.
+PASS: full-horizon simulator matches accelerated summary at all four times for six diverse configurations.
+error: ignoring const execution_exception& while preparing to exit

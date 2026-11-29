@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the manuscript if using this work."
+title: "Cooperative Foraging: Communication, Distance and Information Accuracy"
+type: software
+version: "v4-reproduced"
+authors:
+  - family-names: Arnous
+    given-names: Ibrahim
+  - family-names: Amin
+    given-names: Nikhil
+  - family-names: Zhao
+    given-names: Yaohua
+repository-code: "https://github.com/IARNOUS/scudem-cooperative-foraging"
