@@ -14,3 +14,11 @@ octave-workspace
 /data/*_tasks_[0-9].csv
 /manuscript/
 /submission/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+.env
+*.blg
+*.bbl
+*.out
+*.thm

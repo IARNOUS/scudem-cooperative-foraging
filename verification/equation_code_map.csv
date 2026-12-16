@@ -8,6 +8,6 @@ equations,component,file,line_start,line_end,assessment
 15,Next-event scheduling,SCUDEM_Foraging_v4.m,188,214,"Includes scheduled messages, arrivals, feeding depletion, incidental site entry and waiting-agent expiration wakeups."
 7,Food-time integral and threshold time,run_batch.m,15,24,Linear interpolation and trapezoidal integration of piecewise-linear intake; all archived t90 outcomes reached.
 16,Dimensionless equations,manuscript,0,0,Analytical rescaling; no separate simulated state or new fitted parameters.
-"17, 23",Paired uncertainty,analyze.py,13,17,Per-world differences and Student t intervals; independently reimplemented in audit_archive.py.
+"17, 23",Paired uncertainty,analyze.py,13,17,Per-world differences and Student t intervals; see analysis/check_archive.py for current checks.
 "18–22, 25–26",Game and dominance,analyze.py,93,97,"Payoffs from baseline individual means; algebraic dominance, mixture and perturbation arguments are manuscript analysis."
 24,Sensitivity,analyze.py,45,53,Uniform finite factorial averaging and 2000 paired-world bootstrap draws; seed 4501.

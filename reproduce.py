@@ -1,10 +1,11 @@
 """Rebuild the two-forager study from checked-in data in an isolated directory."""
+
 import argparse
 import os
-from pathlib import Path
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "build"
@@ -29,24 +30,35 @@ def stage():
         ("data/extended/repeat?.csv", OUT / "study"),
     ]:
         for source in ROOT.glob(pattern):
+            if source.name == "check_inputs.py":
+                continue
             shutil.copyfile(source, target / source.name)
     shutil.copyfile(ROOT / "data/robustness_contrasts.csv", OUT / "data/robustness.csv")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--octave", action="store_true", help="also replay 37 simulator tasks")
-    parser.add_argument("--no-plots", action="store_true", help="skip figure generation")
+    parser.add_argument(
+        "--octave", action="store_true", help="also replay 37 original and 15 replication tasks"
+    )
+    parser.add_argument(
+        "--no-plots", action="store_true", help="skip figure generation"
+    )
     args = parser.parse_args()
     os.environ["MPLBACKEND"] = "Agg"
     os.environ.setdefault("MPLCONFIGDIR", str(OUT / ".matplotlib"))
     if os.environ.get("PYTHONOPTIMIZE") or not __debug__:
         parser.error("Run with Python assertions enabled.")
+    subprocess.run([sys.executable, str(ROOT / "analysis/check_inputs.py")], check=True)
     stage()
     scripts = [
-        "check_archive.py", "study/instrument.py", "study/track.py",
-        "study/analyze_extension.py", "study/check_tables.py",
-        "study/followup.py", "table8.py",
+        "check_archive.py",
+        "study/instrument.py",
+        "study/track.py",
+        "study/analyze_extension.py",
+        "study/check_tables.py",
+        "study/followup.py",
+        "table8.py",
     ]
     if not args.no_plots:
         scripts.append("plots.py")
@@ -60,7 +72,9 @@ def main():
         exe = shutil.which("octave-cli") or shutil.which("octave")
         if not exe:
             parser.error("GNU Octave is required for --octave.")
-        subprocess.run([exe, "-q", "--no-history", "--eval", "replay_sample"], cwd=OUT, check=True)
+        subprocess.run(
+            [exe, "-q", "--no-history", "--eval", "replay_sample"], cwd=OUT, check=True
+        )
     print("Checks passed. Outputs are in build/.")
 
 

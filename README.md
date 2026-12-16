@@ -3,11 +3,13 @@
 **Ibrahim Arnous, Nikhil Amin and Yaohua Zhao** · Embry-Riddle Aeronautical University<br>
 Project advisor: Ronald Adams · SCUDEM XI 2026, Problem B · Team 26038
 
-What happens when a forager can decide whether to listen to a competitor? This repository contains the original two-forager simulation, the expanded game, and the data and scripts needed to reproduce both analyses.
+A silent forager can still follow a misleading report. We modeled two animals competing for a finite food supply to ask how much each gains by changing what it sends and what it listens to.
 
-[Original competition model](https://github.com/IARNOUS/scudem-cooperative-foraging/tree/efb0e4c621db869158405db3295d03ea970d0c41) · [Payoff matrices](data/extended/table8.csv) · [Replication guide](REPLICATION.md) · [Software citation](CITATION.cff)
+**Research software · 4.1.0-rc.1** · [Reproduce the results](#reproduce-the-analysis) · [Data and methods](REPLICATION.md) · [Verification](verification/README.md)
 
-## What changed after the competition
+[Original competition model](https://github.com/IARNOUS/scudem-cooperative-foraging/tree/efb0e4c621db869158405db3295d03ea970d0c41) · [Payoff matrices](data/extended/table8.csv) · [Software citation](CITATION.cff)
+
+## Reporting and listening
 
 The original model gave each animal two reporting choices. Both animals could act on incoming reports. The follow-up kept the movement, food and feeding rules fixed and changed the choices available to each animal.
 
@@ -18,22 +20,33 @@ The original model gave each animal two reporting choices. Both animals could ac
 | S | Nothing | Applies the standard receiver rule |
 | I | Nothing | Ignores all reports |
 
-In the estimated H/D game, mutual deception (DD) is the unique Nash equilibrium. Allowing either animal to remain silent while listening leaves this result in place, although the advantage over silence against a deceptive partner is uncertain.
+## Results across two samples
 
-Allowing an animal to ignore reports changes the result. Against a deceptive partner, switching from D to I increased individual intake by **14.89 food units** on 100 fresh landscapes (paired 95% interval 10.62 to 19.16). The four-action intake game has three pure equilibria, II, ID and DI. Each produces the same paths as mutual silence because neither animal acts on a message and sending has no direct cost.
+Mutual deception (DD) is the unique Nash equilibrium of the estimated H/D and H/D/S games. When the partner attempts deception, the choice between D and S is close. The table shows how much individual intake changes against that partner. Each column uses 100 landscapes and paired 95% intervals.
+
+| Change in policy | Original validation | Independent replication |
+|---|---:|---:|
+| S → D | +2.31 [−2.51, 7.13] | +0.10 [−5.31, 5.50] |
+| D → I | +17.44 [12.22, 22.66] | **+14.89 [10.62, 19.16]** |
+
+![Matched intake differences and 95% intervals. Against deception, ignoring incoming reports increases individual intake in both samples. The pair advantage of the short-range policy does not replicate.](figures/replication.svg)
+
+*Panel A compares individual choices. Panel B compares mutual silence with mutual honesty, first under the baseline and then with occupied-site avoidance. The last row compares the policy selected to collect 90% of the food fastest with its own silent control.*
+
+When players can opt out of receiving reports, the estimated four-action intake game has three pure equilibria, II, ID and DI. Each produces the same paths as mutual silence because neither animal acts on a message and sending has no direct cost.
 
 These comparisons use simulated food intake through time 300. They do not establish how wild spider monkeys communicate. The model assumes finite food, equal feeding rates, known site locations and no learning of a partner’s reliability.
 
 ## Reproduce the analysis
 
-From the repository root in a Python environment, run
+From the repository root in a Python 3.12 environment, run
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-tested.txt
 python reproduce.py
 ```
 
-The command checks the archived data, reconstructs policy selection and sensitivity estimates, verifies the payoff matrices and writes eight figures in PDF and PNG formats. It stages working files under `build/` and leaves the archived inputs untouched.
+The command verifies the input checksums and experimental design, checks the archived data, reconstructs policy selection and sensitivity estimates, verifies the payoff matrices and writes eight figures in PDF and PNG formats. It stages working files under `build/` and leaves the archived inputs untouched.
 
 | Output | Contents |
 |---|---|
@@ -42,7 +55,7 @@ The command checks the archived data, reconstructs policy selection and sensitiv
 | `build/study/followup_estimates.csv` | Fresh replication, travel and adjusted comparisons |
 | `build/figures/` | Eight figures from the expanded analysis |
 
-For a quick check, run `python reproduce.py --no-plots`. With GNU Octave installed, `python reproduce.py --octave` also tests the simulator and replays 37 archived tasks. The [replication guide](REPLICATION.md) explains how to regenerate all simulation rows.
+For a quick check, run `python reproduce.py --no-plots`. With GNU Octave installed, `python reproduce.py --octave` also tests the simulator and replays 37 original tasks and all 15 treatments on one replication landscape. The [replication guide](REPLICATION.md) explains how to regenerate all simulation rows.
 
 ## Run a single baseline world
 
@@ -72,11 +85,11 @@ The reference runs used GNU Octave 10.3.0. MATLAB random streams can differ. The
 | [data/extended](data/extended/) | Follow-up observations, fresh replication and four-action payoffs |
 | [study](study/) | Simulation extensions, paired estimates and diagnostic checks |
 | [analysis](analysis/) | Data checks, payoff reconstruction, replay and plotting |
-| [figures](figures/) | Original competition figures, retained for comparison |
+| [figures](figures/) | Replication comparison and numbered figures from the original study |
 | [verification](verification/) | Historical verification of the original 10,392 tasks |
 
 ## Citation and scope
 
 Use [CITATION.cff](CITATION.cff) for author information. Cite the commit used for your analysis. The archived v4 snapshot above contains the original study. The extended analysis requires this revision or a later compatible version.
 
-The manuscript and journal correspondence are kept outside the public repository. This project is independent of COMAP. No open-source license has been assigned.
+The code and data are shared for research verification. The authors have not assigned an open-source license. This is an independent student project.

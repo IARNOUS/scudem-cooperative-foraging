@@ -5,13 +5,15 @@ Run commands from the repository root unless a step says otherwise. Use Python w
 ## 1. Check the supplied results
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-tested.txt
 python reproduce.py --octave
 ```
 
+The tested requirements pin the four direct dependencies. For an existing environment, [requirements.txt](requirements.txt) lists the same packages without pins.
+
 Omit `--octave` for analysis from CSVs alone. Each invocation refreshes the working copies under `build/`. Save any custom runs elsewhere before repeating it. The original model in [code](code/) is preserved byte for byte. The v3 wording in its first comment is historical. The entry point and checked SHA-256 identify v4.
 
-The script stages the archived CSVs and code, verifies the original 486-setting search and bootstrap intervals, checks the 500 common baseline runs, and rebuilds the expanded matrices. The optional Octave check compares all recorded fields for 10 training tasks, all 17 validation configurations with one seed each and 10 controlled tasks. Blank accuracy denotes zero messages. The comparison accepts absolute error up to 1e-9 plus relative error of 1e-10.
+Before staging, the script checks input hashes and matches each follow-up row to a seed, treatment and rule. Run `python analysis/check_inputs.py` for this check alone, using only the Python standard library. The script stages the archived CSVs and code, verifies the original 486-setting search and bootstrap intervals, checks the 500 common baseline runs, and rebuilds the expanded matrices. The optional Octave check compares all recorded fields for 10 training tasks, all 17 validation configurations with one seed each and 10 controlled tasks. It also replays the 15 treatments on seed 51001 and compares the entire SS, ID and DI histories for that world. Blank accuracy denotes zero messages. The comparison accepts absolute error up to 1e-9 plus relative error of 1e-10.
 
 ## 2. Understand the data
 

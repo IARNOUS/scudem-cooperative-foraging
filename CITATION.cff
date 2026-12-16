@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite this research software if using this work."
+message: "Please cite this software and record the exact Git commit used in your analysis."
 title: "Cooperative Foraging: Communication, Distance and Information Accuracy"
 type: software
-version: "v4 with replicated reporting and receiver policies"
+version: "4.1.0-rc.1"
 authors:
   - family-names: Arnous
     given-names: Ibrahim
@@ -11,3 +11,14 @@ authors:
   - family-names: Zhao
     given-names: Yaohua
 repository-code: "https://github.com/IARNOUS/scudem-cooperative-foraging"
+abstract: >-
+  Event-driven simulations of two foragers sharing a finite food supply.
+  The software compares individual incentives and pair intake under honest
+  reporting, attempted deception, silence and a decision to ignore reports.
+  It includes matched simulation data and an independent landscape replication.
+keywords:
+  - cooperative foraging
+  - game theory
+  - agent-based modeling
+  - numerical simulation
+  - information sharing

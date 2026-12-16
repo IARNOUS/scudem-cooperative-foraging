@@ -23,4 +23,44 @@ for stage={'training','validation','questions'}
  assert(all(all(isnan(expected) | abs(result-expected)<=1e-9+1e-10*abs(expected))));
  fprintf('%s: %d complete rows match\n',name,numel(idx));
 end
+replay_replication();
+end
+
+function replay_replication()
+% Exercise all fresh-world treatments and compare the two animals' paths.
+fid = fopen(fullfile('study','repeat0.csv'),'r');
+assert(fid >= 0);
+rows = textscan(fid, ['%f%s' repmat('%f',1,13)], 'Delimiter',',','HeaderLines',1);
+fclose(fid);
+indices = find(rows{1} == 51001);
+assert(numel(indices) == 15);
+paths = struct();
+for i = indices'
+    c = tracked('config');
+    c.seed = 51001;
+    c.T = 300;
+    c.initialSeparation = 50;
+    c.R = 60;
+    c.strategy = rows{2}{i};
+    rule = rows{3}(i);
+    c.avoid = (rule == 1);
+    if rule == 2
+        c.initialSeparation = 20;
+        c.interval = 2;
+        c.R = 25;
+        c.detail = 'coarse';
+        c.cellWidth = 25;
+    end
+    r = tracked('single',c);
+    early = trapz(r.history(:,1),r.history(:,end-1:end))/(c.T*c.stock*c.foodSites);
+    actual = [r.E(:)' early r.shared r.both r.distinct r.empty r.error ...
+              r.lost r.redirect r.arrEmpty];
+    expected = cellfun(@(col) col(i), rows(4:end));
+    assert(all(abs(actual-expected) <= 1e-9 + 1e-10*abs(expected)));
+    if rule == 0
+        paths.(c.strategy) = r.history;
+    end
+end
+assert(isequal(paths.SS, paths.ID, paths.DI));
+fprintf('Replication: 15 rows match. SS, ID and DI histories agree on seed 51001.\n');
 end
