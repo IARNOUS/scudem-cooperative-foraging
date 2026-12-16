@@ -7,5 +7,5 @@ check_harness(root);
 for stage={'training','validation','questions'}
  name=stage{1};run_batch(fullfile(root,'data',[name '_tasks.csv']),fullfile(root,'data',[name '_results.csv']));
 end
-fprintf('CSV files recreated. Run Python analyze.py and build_report.py to regenerate the report.\n');
+fprintf('CSV files recreated. Run python code/analyze.py from the repository root for the original analysis.\n');
 end

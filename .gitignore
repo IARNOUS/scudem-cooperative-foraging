@@ -7,3 +7,10 @@ octave-workspace
 
 # Manuscripts are withheld until publication.
 /paper/
+/build/
+*.log
+*.aux
+*.synctex.gz
+/data/*_tasks_[0-9].csv
+/manuscript/
+/submission/
