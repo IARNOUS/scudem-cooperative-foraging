@@ -5,9 +5,9 @@ Project advisor: Ronald Adams · SCUDEM XI 2026, Problem B · Team 26038
 
 A silent forager can still follow a misleading report. We modeled two animals competing for a finite food supply to ask how much each gains by changing what it sends and what it listens to.
 
-**Research software · 4.1.0-rc.1** · [Reproduce the results](#reproduce-the-analysis) · [Data and methods](REPLICATION.md) · [Verification](verification/README.md)
+**Research software · 4.2.0-rc.1** · [Reproduce the results](#reproduce-the-analysis) · [Data and methods](REPLICATION.md) · [Verification](verification/README.md)
 
-[Original competition model](https://github.com/IARNOUS/scudem-cooperative-foraging/tree/efb0e4c621db869158405db3295d03ea970d0c41) · [Payoff matrices](data/extended/table8.csv) · [Software citation](CITATION.cff)
+[Original competition model](https://github.com/IARNOUS/scudem-cooperative-foraging/tree/efb0e4c621db869158405db3295d03ea970d0c41) · [Payoff matrices](checks/payoffs.csv) · [Software citation](CITATION.cff)
 
 ## Reporting and listening
 
@@ -19,8 +19,23 @@ The original model gave each animal two reporting choices. Both animals could ac
 | D | Attempts to mislead | Applies the standard receiver rule |
 | S | Nothing | Applies the standard receiver rule |
 | I | Nothing | Ignores all reports |
+| X | Attempts to mislead | Ignores all reports |
+| Y | Honest reports based on its observations | Ignores all reports |
 
-## Results across two samples
+## Six-action game
+
+At times 200, 300, 450 and 600, both samples give the same nine pure equilibria. Both animals ignore incoming reports. The fresh-sample advantage of ignoring Y at time 600 is 1.91 units with a paired 95% interval of [−0.53, 4.35]. The five pure profiles involving Y depend on this comparison.
+
+For the expanded Table 8, use [the six-action analysis](checks/README.txt). The following commands check all 288 entries against 7,200 direct simulations and regenerate the typeset tables from the supplied data.
+
+```sh
+cd checks
+python equilibrium.py --direct
+python tables.py
+pdflatex tables.tex
+```
+
+## Restricted games at time 300
 
 Mutual deception (DD) is the unique Nash equilibrium of the estimated H/D and H/D/S games. When the partner attempts deception, the choice between D and S is close. The table shows how much individual intake changes against that partner. Each column uses 100 landscapes and paired 95% intervals.
 
@@ -39,6 +54,8 @@ These comparisons use simulated food intake through time 300. They do not establ
 
 ## Reproduce the analysis
 
+For the six-action game use the commands above. The commands below reproduce the earlier study through the four-action game.
+
 From the repository root in a Python 3.12 environment, run
 
 ```sh
@@ -50,7 +67,7 @@ The command verifies the input checksums and experimental design, checks the arc
 
 | Output | Contents |
 |---|---|
-| `build/table8.csv` | Both four-action intake matrices |
+| `build/table8.csv` | Legacy four-action subset only |
 | `build/study/estimates.csv` | Original role averages and search diagnostics |
 | `build/study/followup_estimates.csv` | Fresh replication, travel and adjusted comparisons |
 | `build/figures/` | Eight figures from the expanded analysis |
